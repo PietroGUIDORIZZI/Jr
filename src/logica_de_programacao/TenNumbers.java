@@ -19,7 +19,7 @@ public class TenNumbers {
             while(op != 0){
                 System.out.println("--- 10 nums ---");
                 System.out.println("Selecione uma opção: ");
-                System.out.println("1- Maior num\n2-Menor num\n3-Média\n4-Pares\n0-Sair.");
+                System.out.println("1- Maior num\n2-Menor num\n3-Média\n4-Pares\n5-Mostrar nums\n0-Sair.");
                 op = sc.nextInt();
                 System.out.println();
 
@@ -36,6 +36,13 @@ public class TenNumbers {
                     case 4:
                         pares(nums);
                         break;
+                    case 5:
+                        for (int i = 0; i < nums.length; i++) {
+                            System.out.print(nums[i]+ " | ");
+                        };
+                        System.out.println();
+                        System.out.println();
+
                     case 0:
                         break;
                     default:
