@@ -1,4 +1,4 @@
-package logica_de_programacao;
+package logica_de_programacao.TenNumbers;
 
 import java.util.Arrays;
 import java.util.Scanner;
