@@ -42,6 +42,7 @@ public class TenNumbers {
                         };
                         System.out.println();
                         System.out.println();
+                        System.out.println();
 
                     case 0:
                         break;
